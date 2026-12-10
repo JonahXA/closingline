@@ -1,2 +1,2 @@
 generated_at,live_matches_forecast,live_matches_resolved,primary_model,enough_data,sig_mean_gap,sig_ci_low,sig_ci_high,sig_p_bootstrap,sig_p_dm
-2026-12-08T22:17:50+00:00,560,558,ensemble,True,0.00499,-0.00265,0.01252,0.2048,0.17
+2026-12-10T01:24:10+00:00,560,559,ensemble,True,0.00507,-0.00248,0.01251,0.1858,0.1633

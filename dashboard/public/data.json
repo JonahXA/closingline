@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:17:51+00:00",
+ "generated_at": "2026-12-10T01:24:12+00:00",
  "leagues": {
   "E0": "Premier League",
   "SP1": "La Liga",
@@ -377,20 +377,6 @@
     "p_away": 0.35,
     "model": "ensemble",
     "generated_at": "2026-09-15T15:31:43+00:00",
-    "mkt_home": null,
-    "mkt_draw": null,
-    "mkt_away": null
-   },
-   {
-    "Div": "SP1",
-    "Date": "2026-10-10",
-    "HomeTeam": "Vallecano",
-    "AwayTeam": "Ath Bilbao",
-    "p_home": 0.3625,
-    "p_draw": 0.2761,
-    "p_away": 0.3614,
-    "model": "ensemble",
-    "generated_at": "2026-10-09T17:24:58+00:00",
     "mkt_home": null,
     "mkt_draw": null,
     "mkt_away": null
@@ -3468,6 +3454,22 @@
     "mkt_home": 0.3316127483,
     "mkt_draw": 0.2938599124,
     "mkt_away": 0.3745273393
+   },
+   {
+    "Div": "SP1",
+    "Date": "2026-10-10",
+    "HomeTeam": "Vallecano",
+    "AwayTeam": "Ath Bilbao",
+    "p_home": 0.3625,
+    "p_draw": 0.2761,
+    "p_away": 0.3614,
+    "model": "ensemble",
+    "generated_at": "2026-10-09T17:24:58+00:00",
+    "FTHG": 0.0,
+    "FTAG": 5.0,
+    "mkt_home": 0.3162565551,
+    "mkt_draw": 0.2964905204,
+    "mkt_away": 0.3872529246
    },
    {
     "Div": "SP1",
@@ -9330,10 +9332,10 @@
    {
     "model": "ensemble",
     "league": "ALL",
-    "matches": 558,
+    "matches": 559,
     "model_brier": 0.5783,
     "market_brier": 0.5733,
-    "model_logloss": 0.9741,
+    "model_logloss": 0.9742,
     "market_logloss": 0.967
    },
    {
@@ -9375,11 +9377,11 @@
    {
     "model": "ensemble",
     "league": "SP1",
-    "matches": 121,
-    "model_brier": 0.567,
-    "market_brier": 0.5498,
-    "model_logloss": 0.9601,
-    "market_logloss": 0.9335
+    "matches": 122,
+    "model_brier": 0.5674,
+    "market_brier": 0.5499,
+    "model_logloss": 0.9606,
+    "market_logloss": 0.9336
    }
   ]
  },
@@ -9508,60 +9510,60 @@
   ]
  },
  "scorecard": {
-  "generated_at": "2026-12-08T22:17:50+00:00",
+  "generated_at": "2026-12-10T01:24:10+00:00",
   "live_matches_forecast": 560,
-  "live_matches_resolved": 558,
+  "live_matches_resolved": 559,
   "primary_model": "ensemble",
   "enough_data": true,
-  "sig_mean_gap": 0.00499,
-  "sig_ci_low": -0.00265,
-  "sig_ci_high": 0.01252,
-  "sig_p_bootstrap": 0.2048,
-  "sig_p_dm": 0.17,
+  "sig_mean_gap": 0.00507,
+  "sig_ci_low": -0.00248,
+  "sig_ci_high": 0.01251,
+  "sig_p_bootstrap": 0.1858,
+  "sig_p_dm": 0.1633,
   "board": [
    {
     "model": "dixon-coles",
-    "matches": 558,
-    "model_brier": 0.5803,
+    "matches": 559,
+    "model_brier": 0.5804,
     "market_brier": 0.5733,
-    "gap": 0.007,
-    "model_logloss": 0.9771,
+    "gap": 0.0071,
+    "model_logloss": 0.9773,
     "market_logloss": 0.967
    },
    {
     "model": "elo-poisson",
-    "matches": 558,
-    "model_brier": 0.5845,
+    "matches": 559,
+    "model_brier": 0.5847,
     "market_brier": 0.5733,
-    "gap": 0.0112,
-    "model_logloss": 0.9838,
+    "gap": 0.0115,
+    "model_logloss": 0.9841,
     "market_logloss": 0.967
    },
    {
     "model": "ensemble",
-    "matches": 558,
+    "matches": 559,
     "model_brier": 0.5783,
     "market_brier": 0.5733,
-    "gap": 0.005,
-    "model_logloss": 0.9741,
+    "gap": 0.0051,
+    "model_logloss": 0.9742,
     "market_logloss": 0.967
    },
    {
     "model": "gbm",
-    "matches": 558,
-    "model_brier": 0.5807,
+    "matches": 559,
+    "model_brier": 0.5805,
     "market_brier": 0.5733,
-    "gap": 0.0074,
-    "model_logloss": 0.9797,
+    "gap": 0.0073,
+    "model_logloss": 0.9795,
     "market_logloss": 0.967
    },
    {
     "model": "xg-dixon-coles",
-    "matches": 558,
-    "model_brier": 0.5798,
+    "matches": 559,
+    "model_brier": 0.5799,
     "market_brier": 0.5733,
-    "gap": 0.0065,
-    "model_logloss": 0.9758,
+    "gap": 0.0067,
+    "model_logloss": 0.976,
     "market_logloss": 0.967
    }
   ]
