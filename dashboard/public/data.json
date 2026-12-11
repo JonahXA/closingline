@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:24:12+00:00",
+ "generated_at": "2026-12-11T04:17:53+00:00",
  "leagues": {
   "E0": "Premier League",
   "SP1": "La Liga",
@@ -9510,7 +9510,7 @@
   ]
  },
  "scorecard": {
-  "generated_at": "2026-12-10T01:24:10+00:00",
+  "generated_at": "2026-12-11T04:17:52+00:00",
   "live_matches_forecast": 560,
   "live_matches_resolved": 559,
   "primary_model": "ensemble",
