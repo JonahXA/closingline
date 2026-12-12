@@ -835,3 +835,61 @@ SP1,2026-12-06,Getafe,Valencia,away,3.25,0.3262,0.0601,0.0067,2026-12-04T19:40:5
 SP1,2026-12-07,Sevilla,Malaga,away,7.5,0.1879,0.4093,0.0157,2026-12-04T19:40:58+00:00,baseline
 SP1,2026-12-07,Sevilla,Malaga,away,7.5,0.1879,0.4093,0.0157,2026-12-04T19:40:58+00:00,selective
 SP1,2026-12-07,Sevilla,Malaga,away,7.5,0.1879,0.4093,0.0157,2026-12-04T19:40:58+00:00,underdogs
+D1,2026-12-12,FC Koln,RB Leipzig,home,3.75,0.3113,0.1674,0.0152,2026-12-12T04:04:09+00:00,baseline
+D1,2026-12-12,FC Koln,RB Leipzig,home,3.75,0.3113,0.1674,0.0152,2026-12-12T04:04:09+00:00,selective
+D1,2026-12-12,FC Koln,RB Leipzig,home,3.75,0.3113,0.1674,0.0152,2026-12-12T04:04:09+00:00,underdogs
+D1,2026-12-12,Paderborn,Elversberg,home,2.3,0.4629,0.0647,0.0124,2026-12-12T04:04:09+00:00,baseline
+D1,2026-12-12,Paderborn,Elversberg,home,2.3,0.4629,0.0647,0.0124,2026-12-12T04:04:09+00:00,favorites
+D1,2026-12-12,M'gladbach,Ein Frankfurt,home,3.0,0.3621,0.0863,0.0108,2026-12-12T04:04:09+00:00,baseline
+D1,2026-12-13,Mainz,Freiburg,home,2.35,0.4401,0.0342,0.0063,2026-12-12T04:04:09+00:00,baseline
+D1,2026-12-13,Mainz,Freiburg,home,2.35,0.4401,0.0342,0.0063,2026-12-12T04:04:09+00:00,favorites
+D1,2026-12-13,Hoffenheim,Bayern Munich,away,1.75,0.6469,0.1321,0.044,2026-12-12T04:04:09+00:00,baseline
+D1,2026-12-13,Hoffenheim,Bayern Munich,away,1.75,0.6469,0.1321,0.044,2026-12-12T04:04:09+00:00,selective
+D1,2026-12-13,Hoffenheim,Bayern Munich,away,1.75,0.6469,0.1321,0.044,2026-12-12T04:04:09+00:00,favorites
+D1,2026-12-13,Werder Bremen,Leverkusen,home,3.8,0.2792,0.061,0.0054,2026-12-12T04:04:09+00:00,baseline
+D1,2026-12-13,Werder Bremen,Leverkusen,home,3.8,0.2792,0.061,0.0054,2026-12-12T04:04:09+00:00,underdogs
+E0,2026-12-12,Fulham,Brentford,home,3.1,0.3619,0.1219,0.0145,2026-12-12T04:04:09+00:00,baseline
+E0,2026-12-12,Fulham,Brentford,home,3.1,0.3619,0.1219,0.0145,2026-12-12T04:04:09+00:00,selective
+E0,2026-12-12,Ipswich,Newcastle,home,3.75,0.2831,0.0616,0.0056,2026-12-12T04:04:09+00:00,baseline
+E0,2026-12-12,Ipswich,Newcastle,home,3.75,0.2831,0.0616,0.0056,2026-12-12T04:04:09+00:00,underdogs
+E0,2026-12-13,Arsenal,Bournemouth,away,6.0,0.1742,0.0452,0.0023,2026-12-12T04:04:09+00:00,baseline
+E0,2026-12-13,Arsenal,Bournemouth,away,6.0,0.1742,0.0452,0.0023,2026-12-12T04:04:09+00:00,underdogs
+E0,2026-12-13,Sunderland,Nott'm Forest,home,3.8,0.2953,0.1221,0.0109,2026-12-12T04:04:09+00:00,baseline
+E0,2026-12-13,Sunderland,Nott'm Forest,home,3.8,0.2953,0.1221,0.0109,2026-12-12T04:04:09+00:00,selective
+E0,2026-12-13,Sunderland,Nott'm Forest,home,3.8,0.2953,0.1221,0.0109,2026-12-12T04:04:09+00:00,underdogs
+E0,2026-12-13,Coventry,Aston Villa,home,3.75,0.3351,0.2566,0.0233,2026-12-12T04:04:09+00:00,baseline
+E0,2026-12-13,Coventry,Aston Villa,home,3.75,0.3351,0.2566,0.0233,2026-12-12T04:04:09+00:00,selective
+E0,2026-12-13,Coventry,Aston Villa,home,3.75,0.3351,0.2566,0.0233,2026-12-12T04:04:09+00:00,underdogs
+E0,2026-12-13,Crystal Palace,Man United,home,3.1,0.3612,0.1197,0.0143,2026-12-12T04:04:09+00:00,baseline
+E0,2026-12-13,Crystal Palace,Man United,home,3.1,0.3612,0.1197,0.0143,2026-12-12T04:04:09+00:00,selective
+E0,2026-12-14,Hull,Tottenham,home,4.75,0.2701,0.283,0.0189,2026-12-12T04:04:09+00:00,baseline
+E0,2026-12-14,Hull,Tottenham,home,4.75,0.2701,0.283,0.0189,2026-12-12T04:04:09+00:00,selective
+E0,2026-12-14,Hull,Tottenham,home,4.75,0.2701,0.283,0.0189,2026-12-12T04:04:09+00:00,underdogs
+F1,2026-12-12,Paris SG,Paris FC,away,7.0,0.1526,0.0682,0.0028,2026-12-12T04:04:09+00:00,baseline
+F1,2026-12-12,Paris SG,Paris FC,away,7.0,0.1526,0.0682,0.0028,2026-12-12T04:04:09+00:00,underdogs
+F1,2026-12-12,Angers,Strasbourg,away,1.91,0.541,0.0333,0.0092,2026-12-12T04:04:09+00:00,baseline
+F1,2026-12-12,Angers,Strasbourg,away,1.91,0.541,0.0333,0.0092,2026-12-12T04:04:09+00:00,favorites
+F1,2026-12-12,Nice,Lens,away,2.88,0.4085,0.1765,0.0235,2026-12-12T04:04:09+00:00,baseline
+F1,2026-12-12,Nice,Lens,away,2.88,0.4085,0.1765,0.0235,2026-12-12T04:04:09+00:00,selective
+F1,2026-12-13,Rennes,Monaco,away,2.9,0.3721,0.0791,0.0104,2026-12-12T04:04:09+00:00,baseline
+F1,2026-12-13,Lyon,Marseille,away,3.1,0.3351,0.0388,0.0046,2026-12-12T04:04:09+00:00,baseline
+I1,2026-12-12,Lecce,Sassuolo,home,2.6,0.4031,0.0481,0.0075,2026-12-12T04:04:09+00:00,baseline
+I1,2026-12-12,Como,Bologna,away,6.0,0.2168,0.3008,0.015,2026-12-12T04:04:09+00:00,baseline
+I1,2026-12-12,Como,Bologna,away,6.0,0.2168,0.3008,0.015,2026-12-12T04:04:09+00:00,selective
+I1,2026-12-12,Como,Bologna,away,6.0,0.2168,0.3008,0.015,2026-12-12T04:04:09+00:00,underdogs
+I1,2026-12-12,Como,Bologna,draw,3.9,0.2768,0.0795,0.0069,2026-12-12T04:04:09+00:00,draws
+I1,2026-12-13,Lazio,Roma,home,3.6,0.3445,0.2402,0.0231,2026-12-12T04:04:09+00:00,baseline
+I1,2026-12-13,Lazio,Roma,home,3.6,0.3445,0.2402,0.0231,2026-12-12T04:04:09+00:00,selective
+I1,2026-12-13,Lazio,Roma,home,3.6,0.3445,0.2402,0.0231,2026-12-12T04:04:09+00:00,underdogs
+I1,2026-12-13,Parma,Fiorentina,home,5.75,0.3051,0.7543,0.0397,2026-12-12T04:04:09+00:00,baseline
+I1,2026-12-13,Parma,Fiorentina,home,5.75,0.3051,0.7543,0.0397,2026-12-12T04:04:09+00:00,selective
+I1,2026-12-13,Parma,Fiorentina,home,5.75,0.3051,0.7543,0.0397,2026-12-12T04:04:09+00:00,underdogs
+I1,2026-12-13,Parma,Fiorentina,draw,4.1,0.295,0.2095,0.0169,2026-12-12T04:04:09+00:00,draws
+I1,2026-12-14,Atalanta,Genoa,home,1.75,0.5933,0.0383,0.0128,2026-12-12T04:04:09+00:00,baseline
+I1,2026-12-14,Atalanta,Genoa,home,1.75,0.5933,0.0383,0.0128,2026-12-12T04:04:09+00:00,favorites
+SP1,2026-12-12,Villarreal,Vallecano,home,1.65,0.6451,0.0644,0.0248,2026-12-12T04:04:09+00:00,baseline
+SP1,2026-12-12,Villarreal,Vallecano,home,1.65,0.6451,0.0644,0.0248,2026-12-12T04:04:09+00:00,favorites
+SP1,2026-12-13,Sociedad,Getafe,away,6.0,0.2005,0.203,0.0102,2026-12-12T04:04:09+00:00,baseline
+SP1,2026-12-13,Sociedad,Getafe,away,6.0,0.2005,0.203,0.0102,2026-12-12T04:04:09+00:00,selective
+SP1,2026-12-13,Sociedad,Getafe,away,6.0,0.2005,0.203,0.0102,2026-12-12T04:04:09+00:00,underdogs
+SP1,2026-12-13,Sociedad,Getafe,draw,4.2,0.2562,0.076,0.0059,2026-12-12T04:04:09+00:00,draws
