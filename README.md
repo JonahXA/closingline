@@ -32,6 +32,15 @@ closingline export      # regenerate dashboard/public/data.json
 
 The dashboard is a static Next.js app in [`dashboard/`](dashboard/), rebuilt and deployed to GitHub Pages on every push.
 
+## Live results (638 matches, September to December 2026)
+
+| | Brier | Log loss |
+|---|---|---|
+| **Ensemble, forecast before kickoff** | **0.5779** | **0.9735** |
+| De-vigged closing line (Bet365) | 0.5721 | 0.9653 |
+
+The live gap is +0.0058 Brier (+1.02%), 95% CI [−0.0014, +0.0130]. It is smaller than the backtest's, but the sample cannot yet separate it from zero or from the backtest. [Full report](reports/LIVE-2026-12.md), including four forecasts that were issued after kickoff and are not scored.
+
 ## Backtest results (3 seasons, 5,286 matches, walk-forward)
 
 | | Brier | Log loss |
@@ -78,7 +87,7 @@ The market wins everywhere — for now. The size of the gap is the research resu
 - [x] Player-level xG squad ratings (`squad.py`) — negative result: redundant with Elo + xG, removed from the GBM
 - [x] Lineup-aware forecasting (`closingline oracle`) — closed on evidence: an upper-bound study shows even perfect lineup knowledge is near-orthogonal to the model's errors
 - [x] **Live scorecard** (`closingline scorecard`) — scores the pre-registered live forecasts against the closing line as matches resolve, with a significance test once 50+ have played. Runs daily, commits `reports/scorecard.csv`, and shows on the dashboard. This is the out-of-sample, unfakeable version of the backtest gap.
-- [ ] **Live-season report** — first meaningful read due after ~matchweek 10, once enough forecasts have resolved for the scorecard's significance test to fire.
+- [x] **Live-season report** ([reports/LIVE-2026-12.md](reports/LIVE-2026-12.md)) — 638 pre-registered matches, September to December 2026: +1.02% behind the closing line, not yet distinguishable from zero or from the backtest's gap.
 
 ## Where this leaves the research question
 
