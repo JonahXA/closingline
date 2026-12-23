@@ -25,7 +25,7 @@ import pandas as pd
 from . import data
 from .evaluate import _scores
 from .markets import add_market_columns
-from .predict import load_all_predictions
+from .predict import kickoff_utc, load_all_predictions
 from .zoo import PRIMARY_MODEL
 
 REPORTS_DIR = Path("reports")
@@ -48,8 +48,16 @@ def _resolved() -> pd.DataFrame:
 
     results = add_market_columns(data.load_results())
     results["Date"] = results["Date"].dt.date.astype(str)
-    keep = ["Div", "Date", "HomeTeam", "AwayTeam", "FTHG", "FTAG", *MKT_COLS]
+    results["kickoff"] = kickoff_utc(results)
+    keep = ["Div", "Date", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "kickoff", "odds_source", *MKT_COLS]
     return preds.merge(results[keep], on=["Div", "Date", "HomeTeam", "AwayTeam"], how="inner")
+
+
+def _issued_late(merged: pd.DataFrame) -> pd.Series:
+    """Forecasts generated at or after kickoff. They stay in predictions/ as
+    issued, but they are not pre-registered, so they are never scored."""
+    issued = pd.to_datetime(merged["generated_at"], utc=True, format="ISO8601")
+    return merged["kickoff"].notna() & (issued >= merged["kickoff"])
 
 
 def run() -> dict:
@@ -63,6 +71,7 @@ def run() -> dict:
         "generated_at": pd.Timestamp.now(tz="UTC").isoformat(timespec="seconds"),
         "live_matches_forecast": int(n_forecasts),
         "live_matches_resolved": 0,
+        "excluded_late": 0,
         "primary_model": PRIMARY_MODEL,
         "enough_data": False,
     }
@@ -72,6 +81,15 @@ def run() -> dict:
             f"{n_forecasts} live forecasts issued; none resolved yet.\n"
             "The scorecard fills in as matches are played."
         )
+        _write(status, pd.DataFrame())
+        return status
+
+    late = _issued_late(merged)
+    status["excluded_late"] = int(
+        merged[late].drop_duplicates(["Div", "Date", "HomeTeam", "AwayTeam"]).shape[0]
+    )
+    merged = merged[~late].reset_index(drop=True)
+    if merged.empty:
         _write(status, pd.DataFrame())
         return status
 
@@ -145,7 +163,8 @@ def _write(status: dict, board: pd.DataFrame) -> None:
 def _print(status: dict, board: pd.DataFrame, sig: dict | None) -> None:
     print(
         f"Live scorecard — {status['live_matches_resolved']} of "
-        f"{status['live_matches_forecast']} pre-registered forecasts resolved"
+        f"{status['live_matches_forecast']} pre-registered forecasts resolved "
+        f"({status['excluded_late']} issued after kickoff, not scored)"
     )
     if not board.empty:
         print(board.to_string(index=False))

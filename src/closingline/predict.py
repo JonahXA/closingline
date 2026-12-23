@@ -26,6 +26,32 @@ PREDICTIONS_DIR = Path("predictions")
 
 KEY = ["Div", "Date", "HomeTeam", "AwayTeam"]
 
+# A forecast only counts as pre-registered if its commit lands before
+# kickoff. GitHub can start the daily cron many hours late, so filtering on
+# the calendar date is not enough: four forecasts (three on 2026-11-27, one
+# on 2026-12-04) were issued 10-25 minutes after kickoff. The buffer covers
+# the time between generating a forecast and pushing the commit.
+ISSUE_BUFFER = pd.Timedelta(minutes=15)
+
+
+def kickoff_utc(df: pd.DataFrame) -> pd.Series:
+    """Kickoff instants in UTC. football-data.co.uk lists UK local time.
+    NaT when the time is missing."""
+    day = pd.to_datetime(df["Date"]).dt.strftime("%Y-%m-%d")
+    time = df["Time"].astype("string") if "Time" in df else pd.Series(pd.NA, df.index, dtype="string")
+    local = pd.to_datetime(day + " " + time, errors="coerce", format="%Y-%m-%d %H:%M")
+    return local.dt.tz_localize(
+        "Europe/London", ambiguous="NaT", nonexistent="NaT"
+    ).dt.tz_convert("UTC")
+
+
+def still_open(fixtures: pd.DataFrame, now: pd.Timestamp) -> pd.Series:
+    """True for fixtures that kick off after `now` plus the buffer. With no
+    listed kickoff time, only fixtures on a later date qualify."""
+    kickoff = kickoff_utc(fixtures)
+    later_date = pd.to_datetime(fixtures["Date"]).dt.date > now.date()
+    return (kickoff > now + ISSUE_BUFFER).where(kickoff.notna(), later_date).astype(bool)
+
 
 def load_all_predictions() -> pd.DataFrame:
     files = sorted(PREDICTIONS_DIR.glob("*.csv"))
@@ -45,6 +71,7 @@ def run(horizon_days: int = 7) -> pd.DataFrame:
         (fixtures["Date"] >= today)
         & (fixtures["Date"] <= today + pd.Timedelta(days=horizon_days))
     ]
+    fixtures = fixtures[still_open(fixtures, pd.Timestamp.now(tz="UTC"))]
 
     existing = load_all_predictions()
     if not existing.empty:

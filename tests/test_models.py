@@ -268,3 +268,36 @@ def test_paper_strategies_filter_by_hypothesis():
     assert STRATEGIES["selective"](small) is None                  # 8% < 10%
     assert STRATEGIES["underdogs"](small) is None                  # odds < 3.5
     assert STRATEGIES["favorites"](small)["outcome"] == "home"
+
+
+def test_fixtures_that_have_kicked_off_are_not_forecast():
+    """Regression: the daily cron can start hours late. Filtering fixtures by
+    date alone issued four forecasts after kickoff (2026-11-27, 2026-12-04)."""
+    from closingline.predict import still_open
+
+    fx = pd.DataFrame({
+        "Date": pd.to_datetime(["2026-11-27"] * 4 + ["2026-11-28"]),
+        "Time": ["19:30", "20:00", "20:30", None, None],
+    })
+    now = pd.Timestamp("2026-11-27T19:54:27Z")
+    # Started; inside the commit buffer; safe; unknown time today; later date.
+    assert still_open(fx, now).tolist() == [False, False, True, False, True]
+
+
+def test_kickoff_times_are_read_as_uk_local_time():
+    from closingline.predict import kickoff_utc
+
+    fx = pd.DataFrame({
+        "Date": pd.to_datetime(["2026-09-04", "2026-11-27"]), "Time": ["18:00", "20:00"],
+    })
+    assert kickoff_utc(fx).dt.strftime("%H:%M").tolist() == ["17:00", "20:00"]  # BST, GMT
+
+
+def test_scorecard_excludes_forecasts_issued_after_kickoff():
+    from closingline.scorecard import _issued_late
+
+    m = pd.DataFrame({
+        "generated_at": ["2026-11-27T19:54:27+00:00"] * 3,
+        "kickoff": pd.to_datetime(["2026-11-27T19:30Z", "2026-11-27T20:00Z", None], utc=True),
+    })
+    assert _issued_late(m).tolist() == [True, False, False]
