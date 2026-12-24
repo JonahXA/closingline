@@ -947,3 +947,28 @@ SP1,2026-12-20,La Coruna,Real Madrid,draw,7.0,0.2026,0.4182,0.0174,2026-12-18T16
 SP1,2026-12-20,La Coruna,Real Madrid,draw,7.0,0.2026,0.4182,0.0174,2026-12-18T16:41:38+00:00,draws
 SP1,2026-12-21,Ath Bilbao,Betis,away,3.7,0.2836,0.0493,0.0046,2026-12-18T16:41:38+00:00,baseline
 SP1,2026-12-21,Ath Bilbao,Betis,away,3.7,0.2836,0.0493,0.0046,2026-12-18T16:41:38+00:00,underdogs
+E0,2026-12-26,Fulham,Brighton,home,3.9,0.2804,0.0936,0.0081,2026-12-24T17:37:45+00:00,baseline
+E0,2026-12-26,Fulham,Brighton,home,3.9,0.2804,0.0936,0.0081,2026-12-24T17:37:45+00:00,underdogs
+E0,2026-12-26,Ipswich,Brentford,home,4.75,0.2211,0.0502,0.0033,2026-12-24T17:37:45+00:00,baseline
+E0,2026-12-26,Ipswich,Brentford,home,4.75,0.2211,0.0502,0.0033,2026-12-24T17:37:45+00:00,underdogs
+E0,2026-12-26,Tottenham,Bournemouth,away,3.0,0.3693,0.1079,0.0135,2026-12-24T17:37:45+00:00,baseline
+E0,2026-12-26,Tottenham,Bournemouth,away,3.0,0.3693,0.1079,0.0135,2026-12-24T17:37:45+00:00,selective
+E0,2026-12-26,Tottenham,Bournemouth,draw,3.6,0.2874,0.0346,0.0033,2026-12-24T17:37:45+00:00,underdogs
+E0,2026-12-26,Tottenham,Bournemouth,draw,3.6,0.2874,0.0346,0.0033,2026-12-24T17:37:45+00:00,draws
+E0,2026-12-26,Hull,Liverpool,home,5.5,0.2146,0.1803,0.01,2026-12-24T17:37:45+00:00,baseline
+E0,2026-12-26,Hull,Liverpool,home,5.5,0.2146,0.1803,0.01,2026-12-24T17:37:45+00:00,selective
+E0,2026-12-26,Hull,Liverpool,home,5.5,0.2146,0.1803,0.01,2026-12-24T17:37:45+00:00,underdogs
+E0,2026-12-26,Hull,Liverpool,draw,4.5,0.249,0.1205,0.0086,2026-12-24T17:37:45+00:00,draws
+E0,2026-12-26,Newcastle,Man City,home,3.9,0.2988,0.1653,0.0143,2026-12-24T17:37:45+00:00,baseline
+E0,2026-12-26,Newcastle,Man City,home,3.9,0.2988,0.1653,0.0143,2026-12-24T17:37:45+00:00,selective
+E0,2026-12-26,Newcastle,Man City,home,3.9,0.2988,0.1653,0.0143,2026-12-24T17:37:45+00:00,underdogs
+E0,2026-12-27,Coventry,Chelsea,home,4.5,0.2885,0.2982,0.0213,2026-12-24T17:37:45+00:00,baseline
+E0,2026-12-27,Coventry,Chelsea,home,4.5,0.2885,0.2982,0.0213,2026-12-24T17:37:45+00:00,selective
+E0,2026-12-27,Coventry,Chelsea,home,4.5,0.2885,0.2982,0.0213,2026-12-24T17:37:45+00:00,underdogs
+E0,2026-12-27,Coventry,Chelsea,draw,4.5,0.2289,0.03,0.0021,2026-12-24T17:37:45+00:00,draws
+E0,2026-12-27,Man United,Nott'm Forest,away,3.6,0.3223,0.1603,0.0154,2026-12-24T17:37:45+00:00,baseline
+E0,2026-12-27,Man United,Nott'm Forest,away,3.6,0.3223,0.1603,0.0154,2026-12-24T17:37:45+00:00,selective
+E0,2026-12-27,Man United,Nott'm Forest,away,3.6,0.3223,0.1603,0.0154,2026-12-24T17:37:45+00:00,underdogs
+E0,2026-12-27,Crystal Palace,Arsenal,home,7.0,0.1653,0.1571,0.0065,2026-12-24T17:37:45+00:00,baseline
+E0,2026-12-27,Crystal Palace,Arsenal,home,7.0,0.1653,0.1571,0.0065,2026-12-24T17:37:45+00:00,selective
+E0,2026-12-27,Crystal Palace,Arsenal,home,7.0,0.1653,0.1571,0.0065,2026-12-24T17:37:45+00:00,underdogs
