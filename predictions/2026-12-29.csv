@@ -1,0 +1,51 @@
+Div,Date,HomeTeam,AwayTeam,p_home,p_draw,p_away,model,generated_at
+E0,2026-12-29,Hull,Leeds,0.2492,0.2837,0.467,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Hull,Leeds,0.2799,0.2528,0.4673,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Hull,Leeds,0.306,0.2599,0.4342,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Hull,Leeds,0.2515,0.2869,0.4616,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Hull,Leeds,0.2632,0.2809,0.4559,ensemble,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Tottenham,Brighton,0.3081,0.2684,0.4235,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Tottenham,Brighton,0.3026,0.2564,0.441,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Tottenham,Brighton,0.379,0.2979,0.323,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Tottenham,Brighton,0.2899,0.2803,0.4298,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Tottenham,Brighton,0.3095,0.2855,0.405,ensemble,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Everton,Man City,0.1951,0.248,0.557,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Everton,Man City,0.2045,0.2313,0.5642,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Everton,Man City,0.1682,0.2257,0.6061,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Everton,Man City,0.2193,0.2396,0.5411,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-29,Everton,Man City,0.207,0.2368,0.5562,ensemble,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Coventry,Brentford,0.243,0.2362,0.5207,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Coventry,Brentford,0.2796,0.2528,0.4676,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Coventry,Brentford,0.3409,0.2083,0.4508,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Coventry,Brentford,0.246,0.2332,0.5208,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Coventry,Brentford,0.2658,0.2282,0.506,ensemble,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Crystal Palace,Bournemouth,0.3555,0.2636,0.3809,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Crystal Palace,Bournemouth,0.3175,0.2581,0.4244,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Crystal Palace,Bournemouth,0.2287,0.2428,0.5284,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Crystal Palace,Bournemouth,0.337,0.2453,0.4177,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Crystal Palace,Bournemouth,0.3107,0.2462,0.4431,ensemble,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Fulham,Arsenal,0.1673,0.2528,0.5799,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Fulham,Arsenal,0.1731,0.217,0.6099,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Fulham,Arsenal,0.2345,0.2273,0.5382,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Fulham,Arsenal,0.1667,0.2434,0.5899,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Fulham,Arsenal,0.1805,0.2403,0.5792,ensemble,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Man United,Sunderland,0.5403,0.2544,0.2053,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Man United,Sunderland,0.5389,0.2373,0.2238,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Man United,Sunderland,0.5745,0.2553,0.1702,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Man United,Sunderland,0.5238,0.2474,0.2288,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Man United,Sunderland,0.5359,0.2497,0.2144,ensemble,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Newcastle,Nott'm Forest,0.5078,0.2529,0.2393,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Newcastle,Nott'm Forest,0.4741,0.2511,0.2747,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Newcastle,Nott'm Forest,0.4272,0.2813,0.2914,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Newcastle,Nott'm Forest,0.4793,0.2561,0.2646,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Newcastle,Nott'm Forest,0.4674,0.2619,0.2707,ensemble,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Aston Villa,Liverpool,0.3726,0.2517,0.3757,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Aston Villa,Liverpool,0.402,0.2595,0.3385,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Aston Villa,Liverpool,0.3171,0.4164,0.2665,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Aston Villa,Liverpool,0.3937,0.2489,0.3573,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Aston Villa,Liverpool,0.3791,0.2827,0.3382,ensemble,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Ipswich,Chelsea,0.243,0.2233,0.5336,dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Ipswich,Chelsea,0.2714,0.2512,0.4775,elo-poisson,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Ipswich,Chelsea,0.2559,0.2406,0.5035,gbm,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Ipswich,Chelsea,0.2448,0.2209,0.5343,xg-dixon-coles,2026-12-29T18:41:53+00:00
+E0,2026-12-30,Ipswich,Chelsea,0.2474,0.2253,0.5273,ensemble,2026-12-29T18:41:53+00:00
