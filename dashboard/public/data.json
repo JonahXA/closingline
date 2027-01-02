@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:48:49+00:00",
+ "generated_at": "2027-01-02T17:20:30+00:00",
  "leagues": {
   "E0": "Premier League",
   "SP1": "La Liga",
@@ -11704,7 +11704,7 @@
   ]
  },
  "scorecard": {
-  "generated_at": "2027-01-01T18:48:48+00:00",
+  "generated_at": "2027-01-02T17:20:29+00:00",
   "live_matches_forecast": 702,
   "live_matches_resolved": 658,
   "excluded_late": 4,
